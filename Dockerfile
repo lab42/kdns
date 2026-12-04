@@ -1,5 +1,5 @@
 # Setup
-FROM alpine:3.24 AS setup
+FROM alpine:3.25 AS setup
 RUN addgroup --gid 10000 -S appgroup && \
     adduser --uid 10000 -S appuser -G appgroup
 
